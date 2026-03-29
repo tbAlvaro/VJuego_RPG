@@ -1,4 +1,7 @@
 package componentes;
 
-public class arma {
+public class arma
+{
+
+
 }
